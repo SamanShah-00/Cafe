@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/general.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Dancing+Script:400,700&display=swap" rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sen:wght@400..800&display=swap"
+        rel="stylesheet">
+    <title>Contact us</title>
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="header_nav">
+            <img src="imgs/klassy-logo.png" alt="logo" class="logo">
+            <ul class="main-nav-list">
+                <li> <a href="./index.html" class="main-nav-link">Home</a></li>
+                <li> <a href="./about.html" class="main-nav-link">About</a></li>
+                <li> <a href="./menu.html" class="main-nav-link">Menu</a></li>
+                <li> <a href="./chef.html" class="main-nav-link">Chefs</a></li>
+                <li> <a href="#" class="main-nav-link">Features</a></li>
+                <li> <a href="./contact.html" class="main-nav-link">Contact Us</a></li>
+            </ul>
+    
+            <div class="nav_toggle">
+                <span class="nav_toggle-line"></span>
+                <span class="nav_toggle-line"></span>
+                <span class="nav_toggle-line"></span>
+            </div>
+        </nav>
+
+    </header>
+    <!-- CONTACT SECTION -->
+    <section class="contact-section margin-bottom-md">
+        <div>
+
+            <span class="subheading">&mdash; Contact Us</span>
+            <h2 class="heading-secondary">
+                Here you can make a reservation or just walkin to our cafe
+            </h2>
+            <p class="specials_menu-desc margin-bottom-md">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Consequatur, corrupti!Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            <div class="contact-box">
+                <div class="contacts">
+                    <button class="btn btn-contact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M224.2 89C216.3 70.1 195.7 60.1 176.1 65.4L170.6 66.9C106 84.5 50.8 147.1 66.9 223.3C104 398.3 241.7 536 416.7 573.1C493 589.3 555.5 534 573.1 469.4L574.6 463.9C580 444.2 569.9 423.6 551.1 415.8L453.8 375.3C437.3 368.4 418.2 373.2 406.8 387.1L368.2 434.3C297.9 399.4 241.3 341 208.8 269.3L253 233.3C266.9 222 271.6 202.9 264.8 186.3L224.2 89z"/></svg></button>
+                    <h3 class="heading-tertiary">Phone No</h3>
+                    <p>
+                        <a class="contact-link" href="tel:415-201-6370">415-201-6370</a><br>
+                        <a class="contact-link" href="tel:080-090-0990">080-090-0990</a>
+                    </p>
+                </div>
+                <div class="contacts">
+                    <button class="btn btn-contact"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M112 128C85.5 128 64 149.5 64 176C64 191.1 71.1 205.3 83.2 214.4L291.2 370.4C308.3 383.2 331.7 383.2 348.8 370.4L556.8 214.4C568.9 205.3 576 191.1 576 176C576 149.5 554.5 128 528 128L112 128zM64 260L64 448C64 483.3 92.7 512 128 512L512 512C547.3 512 576 483.3 576 448L576 260L377.6 408.8C343.5 434.4 296.5 434.4 262.4 408.8L64 260z"/></svg></button>
+                    <h3 class="heading-tertiary">Emails</h3>
+                    <p><a class="contact-link" href="mailto:hello@klassycafe.com">hello@klassycafe.com</a><br>
+                        <a class="contact-link" href="mailto:info@klassycafe.com">info@klassycafe.com</a>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="table-reservation-box">
+            <h2 class="heading-secondary center-text">Table Reservation</h2>
+            <form class="reservation-form" action="#">
+                <input type="text" id="full-name" placeholder="Your Name*" required>
+
+                <input type="email" id="email" placeholder="Your Email Address" required>
+                <input type="number" id="Phone" placeholder="Phone Number*" required>
+                <input type="number" id="number" placeholder="Number Of Guests" required>
+                <input type="number" id="date" placeholder="dd/mm/yyyy">
+                <input type="number" id="time" placeholder="Time">
+                <textarea class="message" name="" id="" rows="4" placeholder="Message"></textarea>
+                <a class="btn center-text" href="#">Make a Reservation</a>
+            </form>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer_socials">
+            <a href="#" class="btn btn-social"><i class="fa-brands fa-square-facebook"></i> </a>
+            <a href="#" class="btn btn-social"> <i class="fa-brands fa-twitter btn"></i></a>
+            <a href="#" class="btn btn-social"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="btn btn-social"> <i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="footer_logo">
+            <img src="imgs/white-logo.png" alt="" class="logo">
+        </div>
+        <div class="footer_copy">
+            <p> &copy; copyright Brew & Beans Cafe Co.
+                Designed by Saman</p>
+        </div>
+    </footer>
+</body>
+
+</html>

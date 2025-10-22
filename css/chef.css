@@ -1,0 +1,40 @@
+.chef-section{
+    max-width: 130rem;
+    margin: 8rem auto;
+     background-color: rgb(246, 245, 244);
+    padding: 2rem 9.6rem;
+    border-radius: 6px;
+
+}
+.img-box{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    /* align-items: center; */
+    /* justify-content: center; */
+    gap: 4rem;
+}
+.chef-img{
+    border: 1px solid rgb(227, 224, 224);
+    padding: 0.6rem;
+}
+.chef-img img{
+    width: 100%;
+    min-height:400px;
+}
+.img-box p{
+    color: #aba6a6;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+.chef-title{
+    font-size: 2.8rem;  
+     color: #3d3b3a;
+}
+.chef-img:hover
+{
+    border:1px solid #f5493d;
+}
+.chef-img h3:hover{
+    color: #f5493d;
+
+}
